@@ -1,3 +1,0 @@
-### Research
-
-### Literature Review
