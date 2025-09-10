@@ -1,5 +1,3 @@
-## Design Process
-
 ### Conference Poster & Promotional Material
 
 ### Link to the prototype
