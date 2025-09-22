@@ -15,6 +15,21 @@
 * Frugality - cooking as a way to save money, “you can provide healthy, nutritious food to your family on a budget”
 * Service - pride in cooking meals for loved ones, “cooking sweets like cheesecakes and birthday cakes and biscuits, things that just give other people pleasure”
 
+### Transcript 2 Findings
+Profile: _22 Year old female University student who has lived out of home for the first time (with housemates) for the last 6ish months_
+
+**Values**
+* Self Expression - cooking is shifting from a chore to a creative and enjoyable activity
+* Family connection - meals were about connection, love and care growing up
+* Independence - cooking provides independence and is seen as an essential life skill
+
+**Learning & Skills**
+* Visual Learner (short form Instagram/TikTok videos)
+* Learnt to cook through observing her mum and then practicing herself
+* Values simplicity, speed and accessibility in recipes
+* Aspires to expand skills (try new recipes)
+* Doesn't like to touch her phone too much when cooking (hygiene)
+
 ## Design Implications
 * Support emotionality and expression by enabling personalisation (e.g. sharing family recipes).
 * Honour cooking rituals by encouraging repeated routines.
