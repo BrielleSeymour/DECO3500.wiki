@@ -20,8 +20,9 @@ Profile: _22 Year old female University student who has lived out of home for th
 
 **Values**
 * Self Expression - cooking is shifting from a chore to a creative and enjoyable activity
-* Family connection - meals were about connection, love and care growing up
+* Family connection - meals were about connection, love and care growing up - enjoys family meals when visiting home
 * Independence - cooking provides independence and is seen as an essential life skill
+* Social connection - enjoys eating out with friends as an activity and way to bond
 
 **Learning & Skills**
 * Visual Learner (short form Instagram/TikTok videos)
@@ -29,6 +30,12 @@ Profile: _22 Year old female University student who has lived out of home for th
 * Values simplicity, speed and accessibility in recipes
 * Aspires to expand skills (try new recipes)
 * Doesn't like to touch her phone too much when cooking (hygiene)
+
+**Habits**
+* Cooks individually most of the time (housemates take turns cooking sometimes)
+* Uses legumes for affordability and nutritional value
+* Has not tried meal-kits (e.g. HelloFresh), but sees the value in them for lightening the load of decision making
+* Enjoys occasional communal cooking (e.g. pizza night with friends)
 
 ## Design Implications
 * Support emotionality and expression by enabling personalisation (e.g. sharing family recipes).
