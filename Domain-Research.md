@@ -8,6 +8,7 @@
 ## User-Based Research
 
 ### Transcript 1 Findings
+Profile: _56 Year old female mother, enjoys cooking and considers herself an expert_
 
 * Care - cooking as an expression of love, “it's a really great pleasure and it's an expression of love.”
 * Social connection - food as central to social gatherings, “Our social life absolutely revolves around food, whether it is going out to dinner, going out to breakfast, going to friends' houses for meals, taking a meal to someone else's house.”
