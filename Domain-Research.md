@@ -1,10 +1,11 @@
 ## Domain Research
 
 ## Literature Review
-
+Barriers to cooking from scratch - time pressure, cost, effort, complex food preferences, kitchen disasters (Lavelle et al., 2016). 
+Higher perceived cooking skills are consistently associated with healthier eating habits (Hermosa-Bosano and Lòpez-Gil, 2025).
+Younger adults are more drawn to using meal kit services, enjoying convenience, lower prices and health benefits (Shin et al., 2024).
 
 ## User-Based Research
-Interviews
 
 ### Transcript 1 Findings
 
@@ -18,5 +19,12 @@ Frugality - cooking as a way to save money
 “you can provide healthy, nutritious food to your family on a budget”
 Service - pride in cooking meals for loved ones 
 “cooking sweets like cheesecakes and birthday cakes and biscuits, things that just give other people pleasure”
+
+## Design Implications
+Support emotionality and expression by enabling personalisation (e.g. sharing family recipes).
+Honour cooking rituals by encouraging repeated routines.
+Reduce barriers by offering fast food style filters, error-recovery and dietary preference filters.
+Strengthen connection by encouraging people to cook and share food together.
+Reinforce growth by helping users see their own improvement over time.
 
 
