@@ -1,4 +1,6 @@
 User testing, Prototyping and Interviews:
+# Brainstorming
+
 
 # Prototype 1 
 
