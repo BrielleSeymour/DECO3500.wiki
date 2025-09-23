@@ -7,7 +7,20 @@ User testing, Prototyping and Interviews:
 
 ![IMG_5958](https://github.com/user-attachments/assets/ee4d5e28-71b7-4ad0-baa6-184192d0bd66)
 
+## Prototype Description
 
+We are building **paired interactive aprons** that let two people (friends, family, etc.) stay socially connected through cooking. Each apron has a **camera, microphone, and speaker**, so wearers can see and talk to each other in real time while preparing food, even from different kitchens.
+
+The aprons include:
+
+- **ESP32 + Arduino control system**: Handles communication, sensor input, and audiovisual streaming.  
+- **Camera + Mic + Speakers**: Capture and transmit audio-video feeds between users.  
+- **Pressure Sensors**: Detect when the apron is worn, triggering interaction.  
+- **LED Strips along the hem**: Act as a **shared progress tracker and ambient display**. Every time a user cooks wearing the apron, a new LED on *both aprons* lights up. The color of the LED reflects the wearer’s identity. Over time, the apron becomes a visual record of each person’s cooking activity. If one person cooks more often, their color begins to dominate both aprons, creating a playful sense of shared accountability and friendly competition.  
+
+## Purpose
+
+This prototype turns cooking into both a **communication channel** and a **ritual of shared presence**, even when physically apart. The audiovisual features make it feel like cooking together, while the LED mechanic makes long-term patterns of activity visible, reinforcing bonds through collaboration, play, and a subtle “who’s cooking more” dynamic.
 
 ## Testing Plan
 
@@ -69,4 +82,29 @@ Objectives relating to family dynamics, home connection and parent-child specifi
 **Audio Recordings**
 
 https://github.com/user-attachments/assets/fb22c2bb-bc49-4f10-8a9b-60caff153774
+
+# Prototype 2
+
+## Systems Diagram
+<img width="1366" height="768" alt="Systems Diagram - Draft-01" src="https://github.com/user-attachments/assets/b579d68c-e5da-4d35-ae50-877bb8b0ccb4" />
+
+### Technical Description
+
+Each apron integrates an **ESP32 microcontroller** connected to a **breadboard** that distributes power, ground, and analog signals to peripherals.  
+
+- **Input Devices**:  
+  - **Camera** streams video to the paired user’s apron and optional mobile interface.  
+  - **Microphone** captures audio for two-way communication.  
+  - **Pressure sensors** embedded in the fabric detect when the apron is worn.  
+
+- **Output Devices**:  
+  - **Speakers** play incoming audio from the paired user.  
+  - **LED strip** along the apron hem illuminates based on cooking activity. Every session lights a new LED, and color dominance shifts depending on which user cooks more often.  
+
+- **Communication Layer**:  
+  - ESP32 modules on both aprons handle **Wi-Fi communication**, sending audio-video feeds and sensor states between users.  
+  - Data flows bidirectionally, ensuring both aprons update in sync.  
+  - A **mobile web interface** provides live camera feed access when needed.  
+
+This setup creates a **networked, mirrored system**, where activity on one apron directly updates the paired apron in real time.
 
