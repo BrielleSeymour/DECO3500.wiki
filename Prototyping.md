@@ -7,6 +7,10 @@ User testing, Prototyping and Interviews:
 
 ![IMG_5958](https://github.com/user-attachments/assets/ee4d5e28-71b7-4ad0-baa6-184192d0bd66)
 
+![20250910_174639](https://github.com/user-attachments/assets/4b14669f-161f-4751-a62c-370e7bd6058c)
+
+
+
 ## Prototype Description
 
 We are building **paired interactive aprons** that let two people (friends, family, etc.) stay socially connected through cooking. Each apron has a **camera, microphone, and speaker**, so wearers can see and talk to each other in real time while preparing food, even from different kitchens.
