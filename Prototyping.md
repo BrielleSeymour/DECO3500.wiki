@@ -64,6 +64,7 @@ Objectives relating to family dynamics, home connection and parent-child specifi
 * The height of the camera should be adjustable based on the user.
 * Further research should focus on kitchen bench heights.
 * Both the beginner and the expert were able to generate similar final products.
+* Both participants reported the goal of making the plane was successful and the solution facilitated this.
 * The beginner's camera was in an incorrect position. This limited ability of the expert to provide guidance.
 * The apron is an effective item to place the camera on.
 
@@ -86,7 +87,7 @@ https://github.com/user-attachments/assets/fb22c2bb-bc49-4f10-8a9b-60caff153774
 # Prototype 2
 
 ## Systems Diagram
-<img width="1366" height="768" alt="Systems Diagram - Draft-01" src="https://github.com/user-attachments/assets/b579d68c-e5da-4d35-ae50-877bb8b0ccb4" />
+<img width="455" height="256" alt="Systems Diagram - Draft-01" src="https://github.com/user-attachments/assets/b579d68c-e5da-4d35-ae50-877bb8b0ccb4" />
 
 ### Technical Description
 
