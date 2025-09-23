@@ -48,6 +48,11 @@ Objectives relating to family dynamics, home connection and parent-child specifi
 ### Observations
 
 ### Interview Results
+* The height of the camera should be adjustable based on the user.
+* Further research should focus on kitchen bench heights.
+* Both the beginner and the expert were able to generate similar final products.
+* The beginner's camera was in an incorrect position. This limited ability of the expert to provide guidance.
+* The apron is an effective item to place the camera on.
 
 
 ### Interview Transcripts
