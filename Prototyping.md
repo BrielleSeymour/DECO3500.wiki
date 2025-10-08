@@ -113,3 +113,18 @@ Each apron integrates an **ESP32 microcontroller** connected to a **breadboard**
 
 This setup creates a **networked, mirrored system**, where activity on one apron directly updates the paired apron in real time.
 
+## Testing Plan
+
+### Objectives
+Through user testing, we aim to investigate the following aspects of the prototype
+* How much did it make you feel more connected to home?
+* How much did it feel like you were cooking with your parent/child?
+* When did you feel like there was the strongest connection between the two of you?
+* Did you feel invited to participate?
+
+### Considerations
+The first
+
+### Testing Procedure
+1. Expl
+
