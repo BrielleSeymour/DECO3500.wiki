@@ -90,6 +90,10 @@ https://github.com/user-attachments/assets/fb22c2bb-bc49-4f10-8a9b-60caff153774
 
 # Prototype 2
 
+## Purpose
+
+Talk about the purpose to focus more on the family and feelings side of things, in a context-specific environment.
+
 ## Systems Diagram
 <img width="455" height="256" alt="Systems Diagram - Draft-01" src="https://github.com/user-attachments/assets/b579d68c-e5da-4d35-ae50-877bb8b0ccb4" />
 
@@ -121,10 +125,29 @@ Through user testing, we aim to investigate the following aspects of the prototy
 * How much did it feel like you were cooking with your parent/child?
 * When did you feel like there was the strongest connection between the two of you?
 * Did you feel invited to participate?
+* Did you feel motivated
 
 ### Considerations
-The first
+As this testing session will be conducted in a real kitchen, there are some safety considerations that need to be taken into account.
+
+### Participants
+State basic demographic info of each participant and the relationship between them - e.g. parent/child. 
+
+### Test Environment
+Explain where this testing session is taking place - in a kitchen????
 
 ### Testing Procedure
-1. Expl
+1. Explain what the prototype is, how it works and what we are testing (~1 min)
+2. Equip them with aprons — cameras turned on (~0.5 min)
+3. Participants will aim to both make tea at the same time, with the 'learner' making it how the 'expert' likes their tea. (Oscar change this to suit your participants if needed e.g. make spaghetti)
+4. After conducting testing and planes are folded, team members will interview the participants to extract values and how our social/ mobile objectives have been met.
+
+### Data Collection
+Things to look out for in the observations. Record notes
+
+
+
+
+
+
 
