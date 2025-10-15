@@ -121,11 +121,11 @@ This setup creates a **networked, mirrored system**, where activity on one apron
 
 ### Objectives
 Through user testing, we aim to investigate the following aspects of the prototype
-* How much did it make you feel more connected to home?
-* How much did it feel like you were cooking with your parent/child?
-* When did you feel like there was the strongest connection between the two of you?
-* Did you feel invited to participate?
-* Did you feel motivated
+* Connection to each other 
+* Communication at a distance
+* Novel means of connection
+* How communication methods are affected my wearables
+* How well the wearable integrates into the space
 
 ### Considerations
 As this testing session will be conducted in a real kitchen, there are some safety considerations that need to be taken into account.
@@ -139,11 +139,30 @@ Explain where this testing session is taking place - in a kitchen????
 ### Testing Procedure
 1. Explain what the prototype is, how it works and what we are testing (~1 min)
 2. Equip them with aprons — cameras turned on (~0.5 min)
-3. Participants will aim to both make tea at the same time, with the 'learner' making it how the 'expert' likes their tea. (Oscar change this to suit your participants if needed e.g. make spaghetti)
-4. After conducting testing and planes are folded, team members will interview the participants to extract values and how our social/ mobile objectives have been met.
+3. Team member will show the expert a tutorial on jullienning carrots (e.g. a youtube video).
+4. Participants will aim to both jullienne carrots, with the expert guiding the learner. 
+5. After conducting testing and planes are folded, team members will interview the participants to extract values and how our social/ mobile objectives have been met.
 
 ### Data Collection
 Things to look out for in the observations. Record notes
+
+### Follow up questions
+* How much did it make you feel more connected to the other person?
+* How much did it feel like you were actually cooking together?
+* How motivated were you by the lights to engage in the cooking activity?
+* How did the light celebration sequence make you feel?
+* Did you feel invited to participate? Why/Why Not?
+* Compared to a traditional facetime call, did your kitchen environment feel any more/less cluttered by our system?
+* How well were you able to focus on completing your cooking task with the addition of the apron and screen?
+* How did wearing the body cam apron make you feel immersed in the experience?
+
+Learner questions
+* Would you describe this as a positive learning experience?
+* Did you feel overwhelmed or stressed while trying to complete the activity? Why/why not?
+
+Expert questions
+* How well did you feel like you were able to convey your knowledge? What were the most effective/least effective techniques?
+* How well did you feel like your partner was able to understand you? Did they struggle with any steps in particular?
 
 
 
