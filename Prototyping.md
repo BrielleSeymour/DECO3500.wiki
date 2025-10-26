@@ -164,7 +164,57 @@ Expert questions
 * How well did you feel like you were able to convey your knowledge? What were the most effective/least effective techniques?
 * How well did you feel like your partner was able to understand you? Did they struggle with any steps in particular?
 
+### Testing Procedure
+1. Explain what the prototype is, how it works and what we are testing (~1 min)
+2. Equip them with aprons — cameras turned on (~0.5 min)
+3. Participants will aim to fold the same paper plane
+4. After conducting testing and planes are folded, team members will interview the participants to extract values and how our social/ mobile objectives have been met.
 
+
+## User Testing: Session 1
+<img width="1025" height="684" alt="User Testing - Round 1" src="https://github.com/user-attachments/assets/52453dda-aa94-4011-b481-1a05eb2551f8" />
+
+### Observations
+
+### Interview Results
+##Social:
+
+# Teacher did not feel more connected to the other person; it just felt like talking over the internet.
+# Apprentice felt slightly more connected through learning how the other person wants instructions interpreted and developing shared understanding through correction.
+# Teacher emphasised that cooking together remotely is fundamentally different from physical copresence; being in the same room would be "so much easier."
+# Apprentice found it felt like "following someone's actions and waiting for them to do stuff" rather than genuine cooking together.
+# Apprentice identified lack of immediate feedback as a major challenge; couldn't just look over his shoulder to see what the teacher was doing.
+# Missing facial feedback was significant for Apprentice; "being able to see his facial feedback, like how he is reacting to what I'm doing would be so telling."
+# Teacher found he could convey knowledge "quite easily" through talking and showing, though acknowledged side by side would be easier.
+# Teacher completely forgot the lights existed until taking off the apron; zero motivational or awareness impact during the experience.
+# Apprentice viewed LEDs as external compliance motivation rather than intrinsic; would use it to "keep my Mum off my back so that she wouldn't harass me to stop eating pizza."
+# Teacher felt "nothing at all" in response to the light celebration sequence.
+# Apprentice's response to celebration was unexpectedly negative; made him feel "like killing someone else."
+# Teacher would not join without explicit invitation; too anxious to participate spontaneously even seeing the other person cooking.
+# Apprentice would "jump on" if he saw someone cooking because wouldn't want to "leave my boy hanging"; even more motivated if family/parents were cooking.
+# Apprentice had an overall positive learning experience; "I learned that cooking isn't actually that bad if you're with someone."
+# Knowledge transfer functionally worked; tasks were successfully completed.
+
+##Mobile:
+
+# Apprentice found the apron "good" and said it "kept me in the frame of mind that I was with someone"; positive immersion effect.
+# Both users found camera angling "a bit fidgety" and required conscious adjustment during cooking.
+# Main distraction for both was making sure the camera was angled correctly for the other person to see.
+# Visibility issues caused minor task errors; Apprentice cut carrot into halves rather than thirds because he couldn't see Teacher's third carrot part.
+# Beyond camera adjustment, neither user found the system significantly distracting from the cooking task itself.
+# Both users were able to focus on completing cooking tasks relatively easily despite the technology.
+
+##Usability:
+
+# Teacher hated wearing the vest; found it "weird and clunky" with a phone hanging off his chest "for no reason."
+# Teacher explicitly stated a tripod would have been more convenient than the apron.
+# Teacher felt the constant weight around his neck reminded him he was in a call but didn't make him more immersed positively.
+# Teacher found the system made the environment MORE cluttered than traditional FaceTime.
+# Apprentice "fucking hates" video calling and found the system "a bit worse" than phone calls.
+# Apprentice found it "easy enough to follow along" with a friend and was not stressed or overwhelmed.
+# Teacher's partner (Apprentice) successfully completed all requested tasks despite the remote format.
+# Apprentice noted difficulty would be "about the same" with family depending on which family member.
+#Teacher acknowledged a more complicated task might have presented more difficulties.
 
 
 
