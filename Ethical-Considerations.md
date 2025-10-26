@@ -21,3 +21,10 @@ Psychological and Social Pressure:
 - Obligation to Participate: As Tyler noted, seeing someone cooking might create social pressure to join even when inconvenient or undesired. This could ensue voluntary connection to become obligatory participation and cause a slight resentful disinclination to participate in future. 
 - Failure Visibility: Any instance of mistakes, areas of friction, struggles, and failed attempts are ostensible to the teacher. This could lead to embarrassment and discouragement rather than supportive learning.
 
+Equity and Access: 
+- Technology Requirements: The current prototype operates using two smartphones, stable internet, two laptop sized-screens, speakers & mics, and the custom apron system. As such, for lower income families this is much harder to accommodate. 
+- Physical Ability: The non-adjustable camera angle, single-sized apron and reliance on typical counter heights, infers that the current prototype doesn’t facilitate for users of varying heights, body types and physical ability. As the system relies on the assumption that users have the physical ability to wear the apron and move freely, this could disregard users with disabilities or mobility limitations.
+- Digital Literacy: Operating under a remote digital connection with a multitude of apparatuses on the apron, it is assumed both users are comfortable and capable of utilising the system. This could potentially exclude less technologically literate adults, e.g. older adults. 
+- Cultural Assumptions About Kitchen Access: Assumes both users have private kitchen spaces and cooking facilities. This may not be true for students in dormitories or people in precarious housing situations.
+
+
