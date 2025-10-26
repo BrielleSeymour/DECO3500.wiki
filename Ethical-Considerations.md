@@ -15,3 +15,9 @@ Power Dynamics and Control:
 - Compliance vs Genuine Motivation: As Jacob noted, the LEDs might motivate cooking to "keep Mum off my back" rather than genuine interest, turning a learning tool into a compliance mechanism. 
 - Asymmetric Visibility: Through the LEDs the “expert” can passively monitor the student's progress without reciprocal visibility into whether the teacher is monitoring their activity. This may feel unbalanced and controlling to the “learner”.
 - Cultural Imposition on Personal Choice: A “teacher” might use the system to enforce specific cooking methods or cultural practices. This may lead to the dismissal of the learner's desire to adapt traditional recipes or explore their own.
+
+Psychological and Social Pressure: 
+- Performance Anxiety: Being under constant watch while learning might create stress, especially for beginners who have nary cooking skills and by extension might feel judged while trying to develop them. 
+- Obligation to Participate: As Tyler noted, seeing someone cooking might create social pressure to join even when inconvenient or undesired. This could ensue voluntary connection to become obligatory participation and cause a slight resentful disinclination to participate in future. 
+- Failure Visibility: Any instance of mistakes, areas of friction, struggles, and failed attempts are ostensible to the teacher. This could lead to embarrassment and discouragement rather than supportive learning.
+
