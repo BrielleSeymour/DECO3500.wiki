@@ -167,8 +167,10 @@ Expert questions
 ### Testing Procedure
 1. Explain what the prototype is, how it works and what we are testing (~1 min)
 2. Equip them with aprons — cameras turned on (~0.5 min)
-3. Participants will aim to fold the same paper plane
-4. After conducting testing and planes are folded, team members will interview the participants to extract values and how our social/ mobile objectives have been met.
+3. Give them their piles of ingredients
+4. Get the 'Master' to instruct the 'Apprentice' on how to make a sandwich (of their own design)
+5. Once the sandwiches are completed, get the 'Master' to instruct the 'Apprentice' on how to Julienne a carrot
+6. Afterwards, interview the participants to extract values and how our social/ mobile objectives have been met.
 
 
 ## User Testing: Session 2
