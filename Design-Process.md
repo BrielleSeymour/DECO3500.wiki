@@ -1,4 +1,6 @@
 ### Conference Poster & Promotional Material
+[Kitchen Sync Poster.pdf](https://github.com/user-attachments/files/23153603/Kitchen.Sync.Poster.pdf)
+[KitchenSync - Flyer.pdf](https://github.com/user-attachments/files/23153615/KitchenSync.-.Flyer.pdf)
 
 ### Link to the prototype
 Instructions on how to use the prototype and deploy it.
