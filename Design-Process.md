@@ -21,7 +21,11 @@ The design process is documented in detail in the [Prototyping](https://github.c
 
 ### Include a list of who did what in the project.
 Oscar Hubbard:
+
 Kate Lockyer:
+
 Brielle Seynour:
+
 Gitanjali Chezhian: Literature review, user interviews, partial contribution to testing process planning, brainstorming solution ideas, systems diagram for Prototype 2, graphic design and printing logistics for marketing materials (pamphlet and poster), production of exhibit aesthetic elements (cutting board, knife), and some (minor) support with soldering and assembly.
+
 Stefan Trifkovic:
