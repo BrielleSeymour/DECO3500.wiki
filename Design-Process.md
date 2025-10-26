@@ -11,7 +11,7 @@ Instead of seeing cooking as an isolated task, our approach reframes it as a way
 The focus is on teaching young people how to cook while grounding the experience in values they care about most: family bonding and community connection.
 
 ### Process 
-## Framework
+# Framework
 We grounded the work in Value Sensitive Design. VSD helped translate the interview values into design moves, for example: supporting care through personal recipe sharing, honoring ritual through repeatable routines, strengthening connection through co-present tasks, and lowering barriers via simple flows, error recovery, and dietary filters. This value-to-feature mapping guided both prototyping and evaluation.
 
 
