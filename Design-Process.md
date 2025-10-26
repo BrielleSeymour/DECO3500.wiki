@@ -22,7 +22,7 @@ The design process is documented in detail in the [Prototyping](https://github.c
 ### Include a list of who did what in the project.
 Oscar Hubbard:
 
-Kate Lockyer:
+Kate Lockyer: Literature review, user interviews, interview analysis and value identification, camera system design and deployment, involved in the early rounds of user testing, created content for the marketing materials.
 
 Brielle Seynour:
 
