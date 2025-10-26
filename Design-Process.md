@@ -5,7 +5,7 @@
 <img width="479" height="654" alt="Screenshot 2025-10-27 at 7 55 49 AM" src="https://github.com/user-attachments/assets/93c02ea7-0e5d-48ca-a0be-2c97d586973b" />
 <img width="479" height="656" alt="Screenshot 2025-10-27 at 7 56 02 AM" src="https://github.com/user-attachments/assets/cef56b0d-41d0-42f4-8000-6afeb1f2e3f0" />
 
-### Link to the prototype and Instructions on how to use the prototype and deploy it.
+### Prototype Link and Deployment Instructions
 
 ### Summary
 This project aims to design a physical computing solution that transforms cooking into a communal experience, even when people are physically apart.
