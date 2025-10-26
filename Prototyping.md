@@ -171,13 +171,13 @@ Expert questions
 4. After conducting testing and planes are folded, team members will interview the participants to extract values and how our social/ mobile objectives have been met.
 
 
-## User Testing: Session 1
-<img width="1025" height="684" alt="User Testing - Round 1" src="https://github.com/user-attachments/assets/52453dda-aa94-4011-b481-1a05eb2551f8" />
+## User Testing: Session 2
+<img width="1025" height="684" alt="User Testing - Round 2" src="https://github.com/user-attachments/assets/52453dda-aa94-4011-b481-1a05eb2551f8" />
 
 ### Observations
 
 ### Interview Results
-##Social:
+## Social:
 
 * Teacher did not feel more connected to the other person; it just felt like talking over the internet.
 * Apprentice felt slightly more connected through learning how the other person wants instructions interpreted and developing shared understanding through correction.
@@ -195,7 +195,7 @@ Expert questions
 * Apprentice had an overall positive learning experience; "I learned that cooking isn't actually that bad if you're with someone."
 * Knowledge transfer functionally worked; tasks were successfully completed.
 
-##Mobile:
+## Mobile:
 
 * Apprentice found the apron "good" and said it "kept me in the frame of mind that I was with someone"; positive immersion effect.
 * Both users found camera angling "a bit fidgety" and required conscious adjustment during cooking.
@@ -204,7 +204,7 @@ Expert questions
 * Beyond camera adjustment, neither user found the system significantly distracting from the cooking task itself.
 * Both users were able to focus on completing cooking tasks relatively easily despite the technology.
 
-##Usability:
+## Usability:
 
 * Teacher hated wearing the vest; found it "weird and clunky" with a phone hanging off his chest "for no reason."
 * Teacher explicitly stated a tripod would have been more convenient than the apron.
