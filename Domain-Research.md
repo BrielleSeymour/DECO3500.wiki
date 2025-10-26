@@ -43,4 +43,7 @@ Profile: _22 Year old female University student who has lived out of home for th
 * Strengthen connection by encouraging people to cook and share food together.
 * Reinforce growth by helping users see their own improvement over time.
 
+## References
+ReferencesHermosa-Bosano, C., & José Francisco López-Gil. (2025). Socioecological correlates of perceived cooking skills among Spanish adolescents: the EHDLA study. Frontiers in Public Health, 13. https://doi.org/10.3389/fpubh.2025.1562110Lavelle, F., Spence, M., Hollywood, L., McGowan, L., Surgenor, D., McCloat, A., Mooney, E., Caraher, M., Raats, M., & Dean, M. (2016). Learning cooking skills at different ages: a cross-sectional study. International Journal of Behavioral Nutrition and Physical Activity, 13(1). https://doi.org/10.1186/s12966-016-0446-yShin, H., Jeon, J., & Lena) Jeong, E. (2024). Investigating consumers’ perceived benefits and risks of meal-kit delivery service. International Journal of Hospitality Management, 119. https://doi.org/10.1016/j.ijhm.2024.103715
+
 
