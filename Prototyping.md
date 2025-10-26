@@ -172,7 +172,8 @@ Expert questions
 
 
 ## User Testing: Session 2
-<img width="1025" height="684" alt="User Testing - Round 2" src="![IMG_0028](https://github.com/user-attachments/assets/7511c290-8c46-4bfe-8b6f-8150ee130c0f)"/>
+![IMG_0028](https://github.com/user-attachments/assets/7511c290-8c46-4bfe-8b6f-8150ee130c0f)
+
 
 ### Observations
 
