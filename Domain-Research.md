@@ -1,5 +1,3 @@
-## Domain Research
-
 ## Literature Review
 * Barriers to cooking from scratch - time pressure, cost, effort, complex food preferences, kitchen disasters (Lavelle et al., 2016). 
 * Higher perceived cooking skills are consistently associated with healthier eating habits (Hermosa-Bosano and Lòpez-Gil, 2025).
