@@ -32,6 +32,8 @@ After devising design implications based on literature reviews and values extrac
 <img width="45%" src="https://github.com/user-attachments/assets/ee4d5e28-71b7-4ad0-baa6-184192d0bd66" />
 <img width="45%" src="https://github.com/user-attachments/assets/ea4a6a88-269a-4f0e-8bda-acd7e6723732" />
 
+
+
 **Initial Sketch of Apron Design**
 
 <img width="479" height="654" src="https://github.com/user-attachments/assets/4b14669f-161f-4751-a62c-370e7bd6058c" />
