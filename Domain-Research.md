@@ -37,7 +37,7 @@ Profile: _22 Year old female University student who has lived out of home for th
 * Enjoys occasional communal cooking (e.g. pizza night with friends)
 
 ### Transcript 3 Findings
-Profile: Early 20s international student living out of home
+Profile: _Early 20s international student living out of home_
 
 **Values**
 * Self sufficiency and independence - values cooking as a life skill "You have to at least be able to cook something... that's basics"
