@@ -28,7 +28,7 @@ Oscar Hubbard: Literature review, hardware construction and assembly, software d
 
 Kate Lockyer: Literature review, user interviews, interview analysis and value identification, camera system design and deployment, involved in the early rounds of user testing, created content for the marketing materials.
 
-Brielle Seynour:
+Brielle Seynour: Literature review, user interviews and interview analysis. Facilitated brainstorming sessions for the group in the ideation phase. Wrote content to be used in the marketing materials.
 
 Gitanjali Chezhian: Literature review, user interviews, partial contribution to testing process planning, brainstorming solution ideas, systems diagram for Prototype 2, graphic design and printing logistics for marketing materials (pamphlet and poster), production of exhibit aesthetic elements (cutting board, knife), and some (minor) support with soldering and assembly.
 
