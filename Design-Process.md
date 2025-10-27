@@ -23,7 +23,7 @@ We grounded the work in Value Sensitive Design. VSD helped translate the intervi
 The design process is documented in detail in the [Prototyping](https://github.com/BrielleSeymour/DECO3500/wiki/Prototyping) section.
 
 
-### Include a list of who did what in the project.
+### Include a list of who did what in the project
 Oscar Hubbard: Literature review, hardware construction and assembly, software development and coding for ESP32 systems, conducted second round of prototype testing and interviews, analysed interview responses for insights, brainstorming solution ideas.
 
 Kate Lockyer: Literature review, user interviews, interview analysis and value identification, camera system design and deployment, involved in the early rounds of user testing, created content for the marketing materials.
