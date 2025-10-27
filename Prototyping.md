@@ -34,9 +34,9 @@ Through user testing, we aim to investigate the following aspects of the prototy
 * How well can the ‘learner’ understand the expert?
 * How confident does the learner feel following and implementing instructions - through audio and video?
 * How much clarification is required for instructions 
-* Something about a shared moment between the two users doing different things at the same time - do they naturally talk and share what they are doing? Or is it a more individual experience?
-* How much did it make me feel more connected to home?
-* How much did it feel like I was cooking with my parent/child?
+* Do users naturally talk and share what they are doing? Or do they carry out their cooking tasks individually?
+* How much did it make them feel more connected to home?
+* How much did they feel like they were cooking with a parent/child?
 * Haptics/Lights - How did you interpret those things?
 * When did you feel like there was the strongest conversational connection?
 * Did you feel invited to participate?
