@@ -88,8 +88,7 @@ Objectives relating to family dynamics, home connection and parent-child specifi
 
 ## Purpose
 
-The purpose of this prototype testing session is to evaluate 
-Talk about the purpose to focus more on the family and feelings side of things, in a context-specific environment.
+The purpose of this prototyping round is to explore the social aspects of the experience, particularly how family members/friends connect and feel situating interactions within the authentic context of a kitchen to better understand 
 
 ## Systems Diagram
 <img width="455" height="256" alt="Systems Diagram - Draft-01" src="https://github.com/user-attachments/assets/b579d68c-e5da-4d35-ae50-877bb8b0ccb4" />
