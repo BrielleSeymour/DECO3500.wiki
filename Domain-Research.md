@@ -97,6 +97,8 @@ Profile: _Final year of university, living at home_
 * Reduce barriers by offering fast food style filters, error-recovery and dietary preference filters.
 * Strengthen connection by encouraging people to cook and share food together.
 * Reinforce growth by helping users see their own improvement over time.
+* Reduce friction and effort in the cooking process.
+* Support learning through experiencing and doing.
 
 ## References
 * Hermosa-Bosano, C., & José Francisco López-Gil. (2025). Socioecological correlates of perceived cooking skills among Spanish adolescents: the EHDLA study. Frontiers in Public Health, 13. https://doi.org/10.3389/fpubh.2025.1562110
