@@ -1,4 +1,4 @@
-### Conference Poster & Promotional Material
+## Poster and Promotional Materials
 
 **Poster**
 
@@ -9,7 +9,7 @@
 <img width="45%" alt="Flyer Side 1" src="https://github.com/user-attachments/assets/93c02ea7-0e5d-48ca-a0be-2c97d586973b" />
 <img width="45%" alt="Flyer Side 2" src="https://github.com/user-attachments/assets/cef56b0d-41d0-42f4-8000-6afeb1f2e3f0" />
 
-### Summary
+## Summary
 This project aims to design a physical computing solution that transforms cooking into a communal experience, even when people are physically apart.
 
 Instead of seeing cooking as an isolated task, our approach reframes it as a way to connect families, friends, and communities across distance. By blending cooking with interactive technologies, we make it possible for users to share recipes, coordinate steps, and feel like they are preparing meals together, no matter where they are.
@@ -35,7 +35,7 @@ After devising design implications based on literature reviews and values extrac
 
 The design process is documented in detail in the [Prototyping](https://github.com/BrielleSeymour/DECO3500/wiki/Prototyping) section.
 
-### Include a list of who did what in the project
+## Include a list of who did what in the project
 **Oscar Hubbard:** Literature review, hardware construction and assembly, software development and coding for ESP32 systems, conducted second round of prototype testing and interviews, analysed interview responses for insights, brainstorming solution ideas.
 
 **Kate Lockyer:** Literature review, user interviews, interview analysis and value identification, camera system design and deployment, involved in the early rounds of user testing, created content for the marketing materials.
