@@ -27,4 +27,9 @@ Equity and Access:
 - Digital Literacy: Operating under a remote digital connection with a multitude of apparatuses on the apron, it is assumed both users are comfortable and capable of utilising the system. This could potentially exclude less technologically literate adults, e.g. older adults. 
 - Cultural Assumptions About Kitchen Access: Assumes both users have private kitchen spaces and cooking facilities. This may not be true for students in dormitories or people in precarious housing situations.
 
+Relationship Dynamics: 
+- Reinforcing Dependency: Having constant expert guidance could prevent learners from developing independence and discourage problem solving and experimentation. 
+- Influencing Natural Interactions: Having a scheduled, technology mediated activity might diminish the organic, spontaneous nature of cooking together. 
+- Guilt and Obligation: Visible lack of progress (empty LED strip) might create guilt for the learner or disappointment for the teacher — straining rather than strengthening relationships. 
+- One Directional Knowledge Flow: The prototype is positioned one way, assuming knowledge flows from teacher to learner. Having unrestricted communication on both ends is vital to avoid potentially dismissing the learner's own culinary discoveries or innovations. 
 
