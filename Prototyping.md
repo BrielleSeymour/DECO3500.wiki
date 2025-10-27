@@ -123,12 +123,10 @@ As this testing session takes place in a real kitchen environment, it is importa
 ### Testing Procedure
 1. Explain what the prototype is, how it works and what we are testing (~1 min)
 2. Equip them with aprons — cameras turned on (~0.5 min)
-3. Team member will show the expert a tutorial on jullienning carrots (e.g. a youtube video).
-4. Participants will aim to both jullienne carrots, with the expert guiding the learner. 
-5. After conducting testing and planes are folded, team members will interview the participants to extract values and how our social/ mobile objectives have been met.
-
-### Data Collection
-Things to look out for in the observations. Record notes
+3. Give them their piles of ingredients
+4. Get the 'Master' to instruct the 'Apprentice' on how to make a sandwich (of their own design)
+5. Once the sandwiches are completed, get the 'Master' to instruct the 'Apprentice' on how to Julienne a carrot
+6. Afterwards, interview the participants to extract values and how our social/ mobile objectives have been met.
 
 ### Follow up questions
 * How much did it make you feel more connected to the other person?
@@ -147,14 +145,6 @@ Learner questions
 Expert questions
 * How well did you feel like you were able to convey your knowledge? What were the most effective/least effective techniques?
 * How well did you feel like your partner was able to understand you? Did they struggle with any steps in particular?
-
-### Testing Procedure
-1. Explain what the prototype is, how it works and what we are testing (~1 min)
-2. Equip them with aprons — cameras turned on (~0.5 min)
-3. Give them their piles of ingredients
-4. Get the 'Master' to instruct the 'Apprentice' on how to make a sandwich (of their own design)
-5. Once the sandwiches are completed, get the 'Master' to instruct the 'Apprentice' on how to Julienne a carrot
-6. Afterwards, interview the participants to extract values and how our social/ mobile objectives have been met.
 
 
 ## User Testing: Session 2
