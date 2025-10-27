@@ -1,6 +1,7 @@
 ### Conference Poster & Promotional Material
 
 **Poster**
+
 <img width="80%" alt="A2 Poster" src="https://github.com/user-attachments/assets/21d41c57-d54b-4cf3-aeb2-3ea32dbdb7e7" />
 
 **Flyer**
