@@ -18,13 +18,13 @@ Profile: _56 Year old female mother, enjoys cooking and considers herself an exp
 Profile: _22 Year old female University student who has lived out of home for the first time (with housemates) for the last 6ish months_
 
 **Values**
-* Self Expression - cooking is shifting from a chore to a creative and enjoyable activity
+* Self expression - cooking is shifting from a chore to a creative and enjoyable activity
 * Family connection - meals were about connection, love and care growing up - enjoys family meals when visiting home
 * Independence - cooking provides independence and is seen as an essential life skill
 * Social connection - enjoys eating out with friends as an activity and way to bond
 
 **Learning & Skills**
-* Visual Learner (short form Instagram/TikTok videos)
+* Visual learner (short form Instagram/TikTok videos)
 * Learnt to cook through observing her mum and then practicing herself
 * Values simplicity, speed and accessibility in recipes
 * Aspires to expand skills (try new recipes)
@@ -35,6 +35,29 @@ Profile: _22 Year old female University student who has lived out of home for th
 * Uses legumes for affordability and nutritional value
 * Has not tried meal-kits (e.g. HelloFresh), but sees the value in them for lightening the load of decision making
 * Enjoys occasional communal cooking (e.g. pizza night with friends)
+
+### Transcript 3 Findings
+Profile: Early 20s international student living out of home
+
+**Values**
+* Self sufficiency and independence - values cooking as a life skill "You have to at least be able to cook something... that's basics"
+* Cultural connection - cooking maintains cultural traditions and expresses love "It's a cultural thing... for gatherings, you always have to prepare food... it's almost like a love language"
+* Enjoyment - eating food should be enjoyable and satisfying
+
+**Learning & Skills**
+* Learns by doing "You have to do it... you can't write a recipe and think you know how to cook"
+* Visual learner - learns by watching examples
+* Knowledge passed down through family "I learn a lot from my mum"
+
+**Habits**
+* Cooks frequently "I try to cook at least a few times a week"
+* Minimal reliance on technology for guidance "I don't really tend to use a video... I just get a list and go from there"
+* Likes being social with food 
+
+
+
+
+
 
 ## Design Implications
 * Support emotionality and expression by enabling personalisation (e.g. sharing family recipes).
