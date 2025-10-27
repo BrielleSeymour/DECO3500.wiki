@@ -19,6 +19,9 @@ The focus is on teaching young people how to cook while grounding the experience
 
 Domain research is extensively documented [here](https://github.com/BrielleSeymour/DECO3500/wiki/Domain-Research).
 
+**The Prototype in use at the Tradeshow**
+<img width="80%" alt="Prototype on the tradeshow day" src="https://github.com/user-attachments/assets/1076ce15-eed8-4539-aec9-f6466520d742" />
+
 ## Process 
 ### Framework
 We grounded the work in Value Sensitive Design. VSD helped translate the interview values into design moves, for example: supporting care through personal recipe sharing, honoring ritual through repeatable routines, strengthening connection through co-present tasks, and lowering barriers via simple flows, error recovery, and dietary filters. This value-to-feature mapping guided both prototyping and evaluation.
