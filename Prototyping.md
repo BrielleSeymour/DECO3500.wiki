@@ -129,9 +129,6 @@ As this testing session takes place in a real kitchen environment, it is importa
 ### Participants
 State basic demographic info of each participant and the relationship between them - e.g. parent/child. 
 
-### Test Environment
-Explain where this testing session is taking place - in a kitchen????
-
 ### Testing Procedure
 1. Explain what the prototype is, how it works and what we are testing (~1 min)
 2. Equip them with aprons — cameras turned on (~0.5 min)
