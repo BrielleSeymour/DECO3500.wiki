@@ -66,17 +66,30 @@ Profile: _Early 20s, living with a couple of housemates_
 **Learning & Skills**
 * Visual learner - learns best through "clear instructions" and "demonstrations"
 * Not particularly motivated to learn new skills
- 
 
 **Habits**
 * Prefers cooking alone indoors - feels discomfort with "too many people in the kitchen"
 * Occasional social cooking outdoors - cooks for others at barbecues/gatherings
 * Frequent takeout use - chooses fast food/premade food for convenience
 
+### Transcript 5 Findings
+Profile: _Final year of university, living at home_
 
+**Values**
+* Craving driven eating - food is an emotional comfort and enjoyable experience
+* Culture and family - "both my parents are chefs... food has always been prominent in my family"
+* High standards - cultural and familial expectations around food "I grew up with a lot of expectations on how certain foods should be"
+* Simplicity - "I like to use ingredients around the house... make stuff very simple"
 
-
-
+**Learning & Skills**
+* Simplicity - "I saw it on a tv show... it looked easy so I made guacamole"
+* Minimal motivation - "I haven't learned yet... I think it's just the effort and time it takes"
+* Dislikes all of the other tasks around cooking - "The process of cooking and washing dishes is a lot of work"
+ 
+**Habits**
+* Rarely cooks - "I only cook if there's no other option"
+* Variety in meals - "I can't have one thing... I always love variety"
+* Avoids parents kitchen spaces - "There's a lot of food and spices... I tend not to go in that room"
 
 ## Design Implications
 * Support emotionality and expression by enabling personalisation (e.g. sharing family recipes).
