@@ -33,3 +33,7 @@ Relationship Dynamics:
 - Guilt and Obligation: Visible lack of progress (empty LED strip) might create guilt for the learner or disappointment for the teacher — straining rather than strengthening relationships. 
 - One Directional Knowledge Flow: The prototype is positioned one way, assuming knowledge flows from teacher to learner. Having unrestricted communication on both ends is vital to avoid potentially dismissing the learner's own culinary discoveries or innovations. 
 
+Data Concerns: 
+- Behavioural Data Collection: The system tracks when and how often a user cooks, developing a behavioural profile without user consent. 
+- Future Concerns: Prototype functionality could be extended to track what foods are cooked, conducting a nutritional and consumption pattern analysis — deepening surveillance and increasing the imperativeness of informed consent. 
+- Third Party Access: Once fully developed, the prototype could be commercialised. Here, video feeds and usage data could be valuable to advertisers, food companies, or health insurers.
