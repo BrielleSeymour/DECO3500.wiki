@@ -43,7 +43,7 @@ The design process is documented in detail in the [Prototyping](https://github.c
 ## Include a list of who did what in the project
 **Oscar Hubbard:** Literature review, hardware construction and assembly, software development and coding for ESP32 systems, conducted second round of prototype testing and interviews, analysed interview responses for insights, brainstorming solution ideas.
 
-**Kate Lockyer:** Literature review, user interviews, interview analysis and value identification, camera system design and deployment, involved in the early rounds of user testing, created content for the marketing materials.
+**Kate Lockyer:** Literature review, user interviews, brainstorming and ideation to develop the end design solution, interview analysis and value identification, camera system design and deployment, involved in the early rounds of user testing - preparing testing materials and monitoring testing, created content for the marketing materials, assisted in the development of trade show prop materials.
 
 **Brielle Seymour:** Literature review, user interviews and interview analysis. Facilitated brainstorming sessions for the group in the ideation phase. Devised the testing objectives and follow up questions for both rounds of prototype testing. Conducted one of the follow up interviews for the first round of prototype testing. Wrote content to be used in the marketing materials. Organised prop materials to be used in the tradeshow. 
 
