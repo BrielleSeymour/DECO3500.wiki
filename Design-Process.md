@@ -4,7 +4,7 @@
 
 <img width="80%" alt="A2 Poster" src="https://github.com/user-attachments/assets/21d41c57-d54b-4cf3-aeb2-3ea32dbdb7e7" />
 
-
+<br/><br/>
 **Flyer**
 
 <img width="45%" alt="Flyer Side 1" src="https://github.com/user-attachments/assets/93c02ea7-0e5d-48ca-a0be-2c97d586973b" />
@@ -25,7 +25,7 @@ We grounded the work in Value Sensitive Design. VSD helped translate the intervi
 
 ### Ideation
 
-After devising design implications based on literature reviews and values extracted from user research interviews (seen [here](https://github.com/BrielleSeymour/DECO3500/wiki/Domain-Research), a group brainstorming session was conducted in order to ideate a large quantity of potential design solutions.
+After devising design implications based on literature reviews and values extracted from user research interviews (seen [here](https://github.com/BrielleSeymour/DECO3500/wiki/Domain-Research), a group brainstorming session was conducted in order to ideate a large quantity of potential design solutions. The concept of a wearable apron that distributes video and audio to an 'expert' for guidance in the cooking process was selected because...
 
 **Evidence of Brainstorming Session**
 
