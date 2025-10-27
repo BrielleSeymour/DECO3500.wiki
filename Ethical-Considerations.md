@@ -14,7 +14,7 @@ Power Dynamics and Control:
 - “Expert” Monitoring & Control: The LED system allows the “teacher”, namely parents, to monitor the learner's cooking frequency, potentially creating unwanted pressure or judgment about eating habits and lifestyle choices. 
 - Compliance vs Genuine Motivation: As Jacob noted, the LEDs might motivate cooking to "keep Mum off my back" rather than genuine interest, turning a learning tool into a compliance mechanism. 
 - Asymmetric Visibility: Through the LEDs the “expert” can passively monitor the student's progress without reciprocal visibility into whether the teacher is monitoring their activity. This may feel unbalanced and controlling to the “learner”.
-- Cultural Imposition on Personal Choice: A “teacher” might use the system to enforce specific cooking methods or cultural practices. This may lead to the dismissal of the learner's desire to adapt traditional recipes or explore their own.
+- Kitchen Access: Assumes both users have private kitchen spaces and cooking facilities. This may not be true for students in dormitories or people in precarious housing situations, namely, from low income families.
 
 Psychological and Social Pressure: 
 - Performance Anxiety: Being under constant watch while learning might create stress, especially for beginners who have nary cooking skills and by extension might feel judged while trying to develop them. 
