@@ -150,9 +150,6 @@ Expert questions
 ## User Testing: Session 2
 ![IMG_0028](https://github.com/user-attachments/assets/7511c290-8c46-4bfe-8b6f-8150ee130c0f)
 
-
-### Observations
-
 ### Interview Results
 ## Social:
 
