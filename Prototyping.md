@@ -88,7 +88,7 @@ Objectives relating to family dynamics, home connection and parent-child specifi
 
 ## Purpose
 
-The purpose of this prototyping round is to explore the social aspects of the experience, particularly how family members/friends connect and feel while engaging in their own context specific kitchen environments. 
+The purpose of this prototyping round is to explore the social aspects of the experience, particularly how family members/friends connect and feel while cooking together in their own context specific kitchen environments. 
 
 ## Systems Diagram
 <img width="455" height="256" alt="Systems Diagram - Draft-01" src="https://github.com/user-attachments/assets/b579d68c-e5da-4d35-ae50-877bb8b0ccb4" />
