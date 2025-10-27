@@ -28,10 +28,12 @@ We grounded the work in Value Sensitive Design. VSD helped translate the intervi
 After devising design implications based on literature reviews and values extracted from user research interviews (seen [here](https://github.com/BrielleSeymour/DECO3500/wiki/Domain-Research), a group brainstorming session was conducted in order to ideate a large quantity of potential design solutions.
 
 **Evidence of Brainstorming Session**
+
 <img width="45%" src="https://github.com/user-attachments/assets/ee4d5e28-71b7-4ad0-baa6-184192d0bd66" />
 <img width="45%" src="https://github.com/user-attachments/assets/ea4a6a88-269a-4f0e-8bda-acd7e6723732" />
 
 **Initial Sketch of Apron Design**
+
 <img width="479" height="654" src="https://github.com/user-attachments/assets/4b14669f-161f-4751-a62c-370e7bd6058c" />
 
 The design process is documented in detail in the [Prototyping](https://github.com/BrielleSeymour/DECO3500/wiki/Prototyping) section.
