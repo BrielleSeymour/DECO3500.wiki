@@ -21,9 +21,9 @@ Domain research is extensively documented [here](https://github.com/BrielleSeymo
 We grounded the work in Value Sensitive Design. VSD helped translate the interview values into design moves, for example: supporting care through personal recipe sharing, honoring ritual through repeatable routines, strengthening connection through co-present tasks, and lowering barriers via simple flows, error recovery, and dietary filters. This value-to-feature mapping guided both prototyping and evaluation.
 
 # Brainstorming
-<img width="1025" height=auto src=https://github.com/user-attachments/assets/ea4a6a88-269a-4f0e-8bda-acd7e6723732>
-<img width="1025" height=auto src=https://github.com/user-attachments/assets/ee4d5e28-71b7-4ad0-baa6-184192d0bd66>
-<img width="1025" height=auto src=https://github.com/user-attachments/assets/4b14669f-161f-4751-a62c-370e7bd6058c>
+<img width="1025" height=auto src="https://github.com/user-attachments/assets/ea4a6a88-269a-4f0e-8bda-acd7e6723732" />
+<img width="1025" height=auto src="https://github.com/user-attachments/assets/ee4d5e28-71b7-4ad0-baa6-184192d0bd66" />
+<img width="1025" height=auto src="https://github.com/user-attachments/assets/4b14669f-161f-4751-a62c-370e7bd6058c" />
 
 The design process is documented in detail in the [Prototyping](https://github.com/BrielleSeymour/DECO3500/wiki/Prototyping) section.
 
