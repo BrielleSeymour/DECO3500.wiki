@@ -25,7 +25,7 @@ We grounded the work in Value Sensitive Design. VSD helped translate the intervi
 
 ### Ideation
 
-After devising design implications based on literature reviews and values extracted from user research interviews (seen [here](https://github.com/BrielleSeymour/DECO3500/wiki/Domain-Research), a group brainstorming session was conducted in order to ideate a large quantity of potential design solutions. The concept of a wearable apron that distributes video and audio to an 'expert' for guidance in the cooking process was selected because...
+After devising design implications based on literature reviews and values extracted from user research interviews (seen [here](https://github.com/BrielleSeymour/DECO3500/wiki/Domain-Research), a group brainstorming session was conducted in order to ideate a large quantity of potential design solutions. The concept of a wearable apron that distributes video and audio to an 'expert' for guidance in the cooking process was selected because of its hands-free nature that suits the context of a kitchen and the sense of routine and familiarity that can be evoked through use of a habituated object like an apron.
 
 **Evidence of Brainstorming Session**
 
