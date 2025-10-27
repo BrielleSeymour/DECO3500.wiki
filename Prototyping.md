@@ -88,6 +88,7 @@ Objectives relating to family dynamics, home connection and parent-child specifi
 
 ## Purpose
 
+The purpose of this prototype testing session is to evaluate 
 Talk about the purpose to focus more on the family and feelings side of things, in a context-specific environment.
 
 ## Systems Diagram
