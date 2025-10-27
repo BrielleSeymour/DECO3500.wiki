@@ -37,7 +37,7 @@ Profile: _22 Year old female University student who has lived out of home for th
 * Enjoys occasional communal cooking (e.g. pizza night with friends)
 
 ### Transcript 3 Findings
-Profile: _Early 20s international student living out of home_
+Profile: _27 years old, working full time, still living at home but getting ready to move out for the first time soon_
 
 **Values**
 * Self sufficiency and independence - values cooking as a life skill "You have to at least be able to cook something... that's basics"
@@ -50,9 +50,28 @@ Profile: _Early 20s international student living out of home_
 * Knowledge passed down through family "I learn a lot from my mum"
 
 **Habits**
-* Cooks frequently "I try to cook at least a few times a week"
+* Cooks frequently to help family out "I try to cook at least a few times a week"
 * Minimal reliance on technology for guidance "I don't really tend to use a video... I just get a list and go from there"
 * Likes being social with food 
+
+### Transcript 4 Findings
+Profile: _Early 20s, living with a couple of housemates_
+
+**Values**
+* Comfort and environment - emotional comfort in a space is important, describes the kitchen as "sterile" and "claustrophobic"
+* Self expression - feels the kitchen lacks personality
+* Relaxed atmosphere - likes outdoor cooking because it's "casual" and allows for listening to music and podcasts
+* Convenience - chooses fast food because it's cheap and easy
+
+**Learning & Skills**
+* Visual learner - learns best through "clear instructions" and "demonstrations"
+* Not particularly motivated to learn new skills
+ 
+
+**Habits**
+* Prefers cooking alone indoors - feels discomfort with "too many people in the kitchen"
+* Occasional social cooking outdoors - cooks for others at barbecues/gatherings
+* Frequent takeout use - chooses fast food/premade food for convenience
 
 
 
