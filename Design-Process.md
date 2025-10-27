@@ -20,6 +20,7 @@ The focus is on teaching young people how to cook while grounding the experience
 Domain research is extensively documented [here](https://github.com/BrielleSeymour/DECO3500/wiki/Domain-Research).
 
 **The Prototype in use at the Tradeshow**
+
 <img width="80%" alt="Prototype on the tradeshow day" src="https://github.com/user-attachments/assets/1076ce15-eed8-4539-aec9-f6466520d742" />
 
 ## Process 
