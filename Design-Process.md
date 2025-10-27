@@ -1,11 +1,11 @@
 ### Conference Poster & Promotional Material
 
+**Poster**
 ![Kitchen Sync Poster](https://github.com/user-attachments/assets/21d41c57-d54b-4cf3-aeb2-3ea32dbdb7e7)
 
+**Flyer**
 <img width="479" height="654" alt="Screenshot 2025-10-27 at 7 55 49 AM" src="https://github.com/user-attachments/assets/93c02ea7-0e5d-48ca-a0be-2c97d586973b" />
 <img width="479" height="656" alt="Screenshot 2025-10-27 at 7 56 02 AM" src="https://github.com/user-attachments/assets/cef56b0d-41d0-42f4-8000-6afeb1f2e3f0" />
-
-### Prototype Link and Deployment Instructions
 
 ### Summary
 This project aims to design a physical computing solution that transforms cooking into a communal experience, even when people are physically apart.
@@ -24,6 +24,10 @@ We grounded the work in Value Sensitive Design. VSD helped translate the intervi
 <img width="479" height="656" src="https://github.com/user-attachments/assets/ea4a6a88-269a-4f0e-8bda-acd7e6723732" />
 <img width="479" height="656" src="https://github.com/user-attachments/assets/ee4d5e28-71b7-4ad0-baa6-184192d0bd66" />
 <img width="479" height="656" src="https://github.com/user-attachments/assets/4b14669f-161f-4751-a62c-370e7bd6058c" />
+
+
+***
+
 
 The design process is documented in detail in the [Prototyping](https://github.com/BrielleSeymour/DECO3500/wiki/Prototyping) section.
 
