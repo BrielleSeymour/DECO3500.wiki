@@ -40,5 +40,5 @@ Data Concerns:
 
 Consent and Autonomy: 
 - Informed Consent Limitations: Insufficiently detailed consent forms or an absence of attention while signing, may cause users to not be aware of the full extent of what data is collected, how long sessions are visible, and who has access to video feeds. 
-- Right to Disconnect: The persistent usage awareness from the LEDs might make it difficult for learners to take breaks without it being visible and potentially judged — influencing autonomy. 
+- Right to Disconnect: The persistent usage awareness from the LEDs might make it difficult for learners to take breaks without it being visible and potentially judged, which may impact autonomy. 
 - Coercive Adoption: Parents and teachers might pressure children to use the prototype. This could be for personal or educational reasons respectively. This removes genuine choice and desire and replaces it with mandatory interaction. 
