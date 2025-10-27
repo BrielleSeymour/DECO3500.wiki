@@ -37,6 +37,7 @@ After devising design implications based on literature reviews and values extrac
 
 <img width="479" height="654" src="https://github.com/user-attachments/assets/4b14669f-161f-4751-a62c-370e7bd6058c" />
 
+<br/><br/>
 The design process is documented in detail in the [Prototyping](https://github.com/BrielleSeymour/DECO3500/wiki/Prototyping) section.
 
 ## Include a list of who did what in the project
