@@ -32,4 +32,4 @@ Brielle Seymour: Literature review, user interviews and interview analysis. Faci
 
 Gitanjali Chezhian: Literature review, user interviews, partial contribution to testing process planning, brainstorming solution ideas, systems diagram for Prototype 2, graphic design and printing logistics for marketing materials (pamphlet and poster), production of exhibit aesthetic elements (cutting board, knife), and some (minor) support with soldering and assembly.
 
-Stefan Trifkovic:
+Stefan Trifkovic: User interviews, literature review and interview analysis with value and primary user needs identification. Was instrumental in user testing testing regarding: construction of testing plan, setup and data collection through observations and interviews in earlier rounds of testing. Throughout the semester, team organisation and braistorming; ensuring ideas were aligned with research data. This assisted in focussed and relevant design concepts during the ideation phase. For the tradeshow: script writing, tradeshow setup and presenting the solution through the pitch.
