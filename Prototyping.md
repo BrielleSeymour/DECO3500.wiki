@@ -124,7 +124,7 @@ Through user testing, we aim to investigate the following aspects of the prototy
 * How well the wearable integrates into the space
 
 ### Considerations
-As this testing session will be conducted in a real kitchen, there are some safety considerations that need to be taken into account.
+As this testing session takes place in a real kitchen environment, it is important to account for potential safety risks such as hot surfaces, spills, sharp objects and limited space. To manage these risks, we cleared unnecessary items from the workspace, avoided the use of active heat sources monitored the entire session.
 
 ### Participants
 State basic demographic info of each participant and the relationship between them - e.g. parent/child. 
