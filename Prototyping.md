@@ -120,9 +120,6 @@ Through user testing, we aim to investigate the following aspects of the prototy
 ### Considerations
 As this testing session takes place in a real kitchen environment, it is important to account for potential safety risks such as hot surfaces, spills, sharp objects and limited space. To manage these risks, we cleared unnecessary items from the workspace, avoided the use of active heat sources monitored the entire session.
 
-### Participants
-State basic demographic info of each participant and the relationship between them - e.g. parent/child. 
-
 ### Testing Procedure
 1. Explain what the prototype is, how it works and what we are testing (~1 min)
 2. Equip them with aprons — cameras turned on (~0.5 min)
