@@ -18,11 +18,11 @@ The focus is on teaching young people how to cook while grounding the experience
 
 Domain research is extensively documented [here](https://github.com/BrielleSeymour/DECO3500/wiki/Domain-Research).
 
-### Process 
-#### Framework
+## Process 
+### Framework
 We grounded the work in Value Sensitive Design. VSD helped translate the interview values into design moves, for example: supporting care through personal recipe sharing, honoring ritual through repeatable routines, strengthening connection through co-present tasks, and lowering barriers via simple flows, error recovery, and dietary filters. This value-to-feature mapping guided both prototyping and evaluation.
 
-# Brainstorming
+### Ideation
 
 After devising design implications based on literature reviews and values extracted from user research interviews (seen [here](https://github.com/BrielleSeymour/DECO3500/wiki/Domain-Research), a group brainstorming session was conducted in order to ideate a large quantity of potential design solutions.
 
